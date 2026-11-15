@@ -4,7 +4,7 @@ Node.js - Backend Runtime Environment, Executes backend JavaScript code
 Express - Backend Web Framework, Routes HTTP requests + structures APIs
 MongoDB - Database, stores and tetrieves persistent app data
 
-Live: http://<EC2-PUBLIC-IP>:5001
+Live: http://<EC2-PUBLIC-IP>:3000
 
 Setup:
 
